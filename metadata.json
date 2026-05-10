@@ -1,0 +1,6 @@
+{
+  "name": "Royalty Elevated",
+  "description": "Premium Nigerian fashion brand emphasizing luxury, confidence, and elevated street-style.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
